@@ -1,0 +1,14 @@
+[project]
+name = "grtec-lmstudio-llm-prompt"
+version = "0.1.0"
+description = "Generate Krea 2 image prompts from a short instruction using a local LM Studio model with bundled system prompts (2D and 3D nodes)."
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/GRTecTools/ComfyUI-GRTec-LMStudio-LLM-Prompt"
+
+[tool.comfy]
+PublisherId = "grtec-tools"
+DisplayName = "GRTec LM Studio LLM Prompt"
